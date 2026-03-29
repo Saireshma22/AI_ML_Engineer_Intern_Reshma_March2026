@@ -1,0 +1,3 @@
+Course: CS102 - Data Structures
+Prerequisites: CS101
+Description: Arrays, linked lists, stacks.

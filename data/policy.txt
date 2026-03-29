@@ -1,0 +1,4 @@
+Policy:
+- Minimum grade required: Pass
+- Max 3 courses per term
+- Prerequisites must be completed before enrollment

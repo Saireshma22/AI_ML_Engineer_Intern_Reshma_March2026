@@ -1,0 +1,5 @@
+Program: BSc Computer Science
+Requirements:
+- Complete CS101, CS102, CS201
+- Choose 2 electives from CS301-CS305
+- Total 5 courses minimum

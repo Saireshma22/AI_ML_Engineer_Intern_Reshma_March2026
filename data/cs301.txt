@@ -1,0 +1,3 @@
+Course: CS301 - Database Systems
+Prerequisites: CS201
+Description: SQL, normalization.

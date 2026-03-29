@@ -1,0 +1,3 @@
+Course: CS201 - Algorithms
+Prerequisites: CS102
+Description: Sorting, searching algorithms.

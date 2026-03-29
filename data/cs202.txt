@@ -1,0 +1,3 @@
+Course: CS202 - Computer Organization
+Prerequisites: CS102
+Description: CPU, memory systems.
